@@ -1,0 +1,33 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Kullanici yuz verisi (GITHUB'A YUKLEMEYIN!)
+faces/*.pkl
+
+# Kullanici ayarlari (Telegram token gizlidir!)
+settings.json
+
+# Intruder screenshot'lari
+logs/*.jpg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Build artifacts
+build/
+dist/
+*.msi
+*.wixobj
+*.wixpdb
+*.spec
+app_files.wxs
+installer.wxs
+LICENSE.rtf
